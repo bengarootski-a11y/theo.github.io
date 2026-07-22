@@ -115,22 +115,25 @@ const ProjectTile = ({ project, index, position, rotation, activeId, onClick, da
           anchorX="left"
           anchorY="bottom"
           maxWidth={4}
-          fontSize={0.8}>
+          fontSize={0.65}>
           {project.title}
         </Text>
-        <group position={[-1.25, 1.4, 0.01]}>
-          <mesh>
-            <planeGeometry args={[1.7, 0.4, 1]} />
-            <meshBasicMaterial color="#777" opacity={0} wireframe />
-            <Edges color="black" lineWidth={1} />
-          </mesh>
-          <Text
-            {...subtitleProps}
-            position={[-0.7, 0.2, 0]}
-            fontSize={0.3}>
-            {project.date.toUpperCase()}
-          </Text>
-        </group>
+       <group position={[-0.85, 1.4, 0.01]}>
+  <mesh>
+    <planeGeometry args={[2.5, 0.4, 1]} />
+    <meshBasicMaterial color="#777" opacity={0} wireframe />
+    <Edges color="black" lineWidth={1} />
+  </mesh>
+
+  <Text
+    {...subtitleProps}
+    position={[-1.05, 0.2, 0.01]}
+    fontSize={0.27}
+    maxWidth={2.2}
+  >
+    {project.date.toUpperCase()}
+  </Text>
+</group>
         <Text
           {...subtitleProps}
           maxWidth={3.8}

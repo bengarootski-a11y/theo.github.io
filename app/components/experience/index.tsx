@@ -39,15 +39,21 @@ const Experience = () => {
     }
   });
 
-  const getTitle = () => {
-    const title = 'experience'.toUpperCase();
-    return title.split('').map((char, i) => {
-      const diff = isMobile ? 0.4 : 0.8;
-      return (
-        <Text key={i} {...fontProps} position={[i * diff, 2, 1]}>{char}</Text>
-      );
-    });
-  };
+ const getTitle = () => {
+  const title = 'BUILDING'.toUpperCase();
+  const diff = isMobile ? 0.4 : 0.8;
+  const offset = ((title.length - 1) * diff) / 2;
+
+  return title.split('').map((char, i) => (
+    <Text
+      key={i}
+      {...fontProps}
+      position={[i * diff - offset, 2, 1]}
+    >
+      {char}
+    </Text>
+  ));
+};
 
   return (
     <group position={[0, -41.5, 12]} rotation={[-Math.PI / 2, 0 ,-Math.PI / 2]}>
@@ -56,19 +62,19 @@ const Experience = () => {
         <shadowMaterial opacity={0.1} />
       </mesh> */}
       <group rotation={[0, 0, Math.PI / 2]}>
-        <group ref={titleRef} position={[isMobile ? -1.8 : -3.6, 2, -2]}>
-          {getTitle()}
-        </group>
+        <group ref={titleRef} position={[0, 2, -2]}>
+  {getTitle()}
+</group>
 
         <group position={[0, -1, 0]} ref={groupRef}>
-          <GridTile title='WORK AND EDUCATION'
+          <GridTile title='EXPERIENCE'
             id="work"
             color='#b9c6d6'
             textAlign='left'
             position={new THREE.Vector3(isMobile ? -1 : -2, 0, isMobile ? 0.4 : 0)}>
             <Work/>
           </GridTile>
-          <GridTile title='SIDE PROJECTS'
+          <GridTile title='VENTURES'
             id="projects"
             color='#bdd1e3'
             textAlign='right'

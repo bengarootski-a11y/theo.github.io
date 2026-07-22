@@ -30,12 +30,14 @@ const TimelinePoint = ({ point, diff }: { point: WorkTimelinePoint, diff: number
     fillOpacity: 2 - 2 * diff,
   }), [textAlign, diff]);
 
-  const titleProps = useMemo(() => ({
-    ...textProps,
-    font: "./soria-font.ttf",
-    fontSize: 0.6,
-    maxWidth: 3,
-  }), [textProps]);
+ const titleProps: Partial<TextProps> = useMemo(() => ({
+  ...textProps,
+  font: "./soria-font.ttf",
+  fontSize: 0.42,
+  maxWidth: 4.5,
+  lineHeight: 0.85,
+  anchorY: "top",
+}), [textProps]);
 
   return (
     <group position={point.point} scale={isMobile ? 0.35 : 0.6}>
@@ -48,14 +50,38 @@ const TimelinePoint = ({ point, diff }: { point: WorkTimelinePoint, diff: number
           <Text {...textProps} fontSize={0.3} position={[-diff / 2, 0, 0]}>
             {point.year}
           </Text>
-          <group position={[0, -0.5, 0]}>
-            <Text {...titleProps} fontSize={0.6} maxWidth={3} position={[0, -diff / 2, 0]}>
-              {point.title}
-            </Text>
-            <Text {...textProps} fontSize={0.2} position={[0, -0.4 - diff, 0]}>
-              {point.subtitle}
-            </Text>
-          </group>
+        <group position={[0, -0.45, 0]}>
+  <Text
+    {...titleProps}
+    position={[0, -diff / 2, 0]}
+  >
+    {point.title}
+  </Text>
+
+  <Text
+    {...textProps}
+    anchorY="top"
+    fontSize={0.18}
+    maxWidth={4.5}
+    lineHeight={1.1}
+    position={[0, -1.25 - diff, 0]}
+  >
+    {point.subtitle}
+  </Text>
+
+  {point.description && (
+    <Text
+      {...textProps}
+      anchorY="top"
+      fontSize={0.13}
+      maxWidth={4.5}
+      lineHeight={1.2}
+      position={[0, -1.75 - diff, 0]}
+    >
+      {point.description}
+    </Text>
+  )}
+</group>
         </group>
       </group>
     </group>
