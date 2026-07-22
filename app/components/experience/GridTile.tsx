@@ -127,12 +127,14 @@ const GridTile = (props: GridTileProps) => {
     document.body.removeEventListener('keydown', handleEscape);
   }
 
+  const isWork = id === "work";
+
   const fontProps: Partial<TextProps> = {
     font: "./soria-font.ttf",
     maxWidth: 2,
     anchorX: 'center',
     anchorY: 'bottom',
-    fontSize: 0.7,
+    fontSize: isWork ? 0.68 : 0.7,
     color: 'white',
     textAlign: textAlign,
     fillOpacity: 0,
@@ -192,9 +194,13 @@ const GridTile = (props: GridTileProps) => {
           />
           <Edges color="white" lineWidth={3}/>
         </mesh>
-        <Text position={[0, -1.8, 0.4]} {...fontProps} ref={titleRef}>
-          {title}
-        </Text>
+        <Text
+  position={[isWork ? 0.1 : 0, -1.8, 0.4]}
+  {...fontProps}
+  ref={titleRef}
+>
+  {title}
+</Text>
       </group>
       <MeshPortalMaterial ref={portalRef} blend={0} resolution={0} blur={0}>
         <color attach="background" args={[color]} />
