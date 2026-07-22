@@ -15,12 +15,12 @@ const vercettiFont = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://example.com/'),
-  title: "Mohit Virli ✌️",
-  description: "A frontend developer by profession, a creative at heart.",
-  keywords: "Mohit Virli, Frontend Engineer, React Developer, Three.js, Creative Developer, Web Development, Angular, JavaScript, TypeScript, Portfolio",
-  authors: [{ name: "Mohit Virli" }],
-  creator: "Mohit Virli",
-  publisher: "Mohit Virli",
+  title: "Theo Seitzman",
+  description: "Always building. Always learning.",
+  keywords: "Theo Seitzman, Student Founder, Entrepreneur, iOS Developer, Product Builder, LockIn, Vida Fresca, Startup, Portfolio, Los Angeles, Oakwood School, Next.js, React, TypeScript",
+  authors: [{ name: "Theo Seitzman" }],
+  creator: "Theo Seitzman",
+  publisher: "Theo Seitzman",
   formatDetection: {
     email: false,
     address: false,
@@ -37,16 +37,16 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Mohit Virli - Frontend Engineer",
-    description: "Frontend engineer by profession, creative at heart.",
-    siteName: "Mohit Virli's Portfolio",
+    title: "Theo Seitzman - Student Founder",
+    description: "Always building. Always learning.",
+    siteName: "Theo Seitzman's Portfolio",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohit Virli - Frontend Engineer",
-    description: "Frontend engineer by profession, creative at heart.",
+    title: "Theo Seitzman - Student Founder",
+    description: "Always building. Always learning.",
   },
   verification: {
     google: "GsRYY-ivL0F_VKkfs5KAeToliqz0gCrRAJKKmFkAxBA",
