@@ -30,16 +30,43 @@ export const WORK_TIMELINE: WorkTimelinePoint[] = [
     position: 'left',
   },
   {
-  point: new THREE.Vector3(0, -1, -10),
-  year: '2026',
-  title: 'Stanford Pre-Collegiate',
-  subtitle: 'Student Leadership Panel',
-  description:
-    'Selected to speak with other students about starting and growing clubs, overcoming leadership challenges, and lessons from building LockIn, Vida Fresca, and my entrepreneurship club.',
-  position: 'left',
-},
+    point: new THREE.Vector3(-4, -3, -8.5),
+    year: '2025-Present',
+    title: 'Oakwood beyond the classroom',
+    subtitle: 'Model United Nations · JV Tennis',
+    description:
+      'Drafting directives in fast-moving crisis simulations—and competing for Oakwood on the tennis court.',
+    position: 'right',
+  },
   {
-    point: new THREE.Vector3(1, 1, -12),
+    point: new THREE.Vector3(-1, 0, -11),
+    year: '2026-Present',
+    title: 'Oakwood Student Admission Committee',
+    subtitle: 'Student Member',
+    description:
+      'Welcoming prospective students and families, answering questions, and sharing an honest view of life at Oakwood.',
+    position: 'left',
+  },
+  {
+    point: new THREE.Vector3(-3, 1, -13.5),
+    year: '2026',
+    title: 'Project: WonderWorks',
+    subtitle: 'Engineering Team · First Place',
+    description:
+      'Programmed and prototyped an Arduino-based device for The Quest. Oakwood\'s team earned first place.',
+    position: 'right',
+  },
+  {
+    point: new THREE.Vector3(0, -1, -16),
+    year: '2026',
+    title: 'Stanford Pre-Collegiate',
+    subtitle: 'Student Leadership Panel · 1 of 20 selected from 720',
+    description:
+      'Shared lessons on launching student initiatives, working through leadership challenges, and building ideas into real projects.',
+    position: 'left',
+  },
+  {
+    point: new THREE.Vector3(1, 1, -18.5),
     year: new Date().toLocaleDateString('default', { year: 'numeric' }),
     title: 'Building...',
     subtitle: 'Next chapter ↓',
